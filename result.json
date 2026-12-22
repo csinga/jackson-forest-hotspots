@@ -1,0 +1,83 @@
+{
+  "high_zone_ha": 0.27,
+  "actual_loss_ha": 0.36,
+  "cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "support": 4,
+      "rate": 0.75,
+      "zone": "high"
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "support": 6,
+      "rate": 0.5,
+      "zone": "high"
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "support": 6,
+      "rate": 0.16667,
+      "zone": "low"
+    },
+    {
+      "row": 0,
+      "col": 3,
+      "support": 4,
+      "rate": 0.0,
+      "zone": "low"
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "support": 5,
+      "rate": 0.6,
+      "zone": "high"
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "support": 8,
+      "rate": 0.375,
+      "zone": "moderate"
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "support": 9,
+      "rate": 0.22222,
+      "zone": "moderate"
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "support": 6,
+      "rate": 0.16667,
+      "zone": "low"
+    },
+    {
+      "row": 2,
+      "col": 1,
+      "support": 5,
+      "rate": 0.2,
+      "zone": "moderate"
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "support": 6,
+      "rate": 0.16667,
+      "zone": "low"
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "support": 4,
+      "rate": 0.25,
+      "zone": "moderate"
+    }
+  ]
+}
